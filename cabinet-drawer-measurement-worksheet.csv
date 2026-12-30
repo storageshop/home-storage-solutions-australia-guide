@@ -1,0 +1,8 @@
+﻿Room,Space ID,Proposed product or SKU,Internal width front mm,Internal width middle mm,Internal width rear mm,Narrowest usable opening mm,Usable depth mm,Usable height mm,Door or extension clearance mm,Obstructions,Mounting surface,Product required width mm,Product required depth mm,Product required height mm,Other manufacturer clearances,Rated load checked,Fit confirmed by,Order status,Notes
+Kitchen,Base cabinet 1,,,,,,,,,,,,,,,,,Not ordered,Enter measured values and manufacturer requirements; do not estimate
+Kitchen,Under-sink cabinet,,,,,,,,,,,,,,,,,Not ordered,Enter measured values and manufacturer requirements; do not estimate
+Kitchen,Cutlery drawer,,,,,,,,,,,,,,,,,Not ordered,Enter measured values and manufacturer requirements; do not estimate
+Pantry,Pantry shelf,,,,,,,,,,,,,,,,,Not ordered,Enter measured values and manufacturer requirements; do not estimate
+Bedroom,Wardrobe section,,,,,,,,,,,,,,,,,Not ordered,Enter measured values and manufacturer requirements; do not estimate
+Bathroom,Vanity drawer,,,,,,,,,,,,,,,,,Not ordered,Enter measured values and manufacturer requirements; do not estimate
+Laundry,Laundry cupboard,,,,,,,,,,,,,,,,,Not ordered,Enter measured values and manufacturer requirements; do not estimate
